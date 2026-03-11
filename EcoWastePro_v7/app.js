@@ -1,6 +1,12 @@
+// ── SUPABASE CONFIG ──────────────────────────────────────────
+const SUPABASE_URL = 'https://ashttstdyikpcxrziaxj.supabase.co';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFzaHR0c3RkeWlrcGN4cnppYXhqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMyMDIwNjMsImV4cCI6MjA4ODc3ODA2M30.wfoSfTsmAJ6cI8-sI6I4YtehcO85m6QBWFWiqTLcF7Q';
+const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
 // ============================================================
 // API KEY MANAGEMENT
 // ============================================================
+
 let ANTHROPIC_API_KEY = '';
 
 function getApiKey() { return ANTHROPIC_API_KEY; }
